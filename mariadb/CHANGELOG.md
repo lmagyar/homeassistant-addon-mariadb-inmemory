@@ -6,6 +6,17 @@ necessary). **You can execute in the command line the**
 `/share/bin/update-mariadb-inmemory-while-ha-core-restarted` **script to do it
 automatically.**
 
+## 4.0.0.1 (forked)
+
+- Update Mariadb to v11.8.10-r0
+- Update App base image to v21.1.1
+- Show timestamps in app logs by default
+- Remove hardcoded service names, use argument value from s6
+- Use a 5s startup healthcheck interval
+- Merge changes from upstream
+  - Validate database and user names, escape passwords and log setup errors
+  - Wait until the backup lock is held
+
 ## 3.0.1.2 (forked)
 
 - Update Mariadb to v11.8.8-r0
