@@ -6,6 +6,11 @@ necessary). **You can execute in the command line the**
 `/share/bin/update-mariadb-inmemory-while-ha-core-restarted` **script to do it
 automatically.**
 
+## vNext (forked)
+
+- Update App base image to v22
+- Bump Alpine to v3.25
+
 ## 4.0.0.1 (forked)
 
 - Update Mariadb to v11.8.10-r0
