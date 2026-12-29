@@ -8,6 +8,7 @@ automatically.**
 
 ## vNext (forked)
 
+- Refactor finish scripts
 - Update App base image to v22
 - Bump Alpine to v3.25
 
